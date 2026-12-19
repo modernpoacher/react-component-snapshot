@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "debug": "^4.4.3",
-    "react-component-name": "^0.0.202"
+    "react-component-name": "^0.0.203"
   },
   "devDependencies": {
     "@babel/core": "7.29.7",
@@ -43,7 +43,7 @@
     "@babel/preset-react": "7.29.7",
     "@eslint-react/eslint-plugin": "5.28.8",
     "@sequencemedia/eslint-config-standard": "0.4.16",
-    "@sequencemedia/eslint-config-typescript": "0.2.34",
+    "@sequencemedia/eslint-config-typescript": "0.2.35",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/debug": "^4.1.13",
@@ -51,7 +51,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/parser": "^8.76.0",
-    "core-js": "^3.51.0",
+    "core-js": "^3.52.0",
     "eslint": "10.17.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
